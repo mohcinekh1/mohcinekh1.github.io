@@ -22,7 +22,7 @@ Les fichiers statiques sont générés dans `dist/client`. Le projet conserve é
 
 Dépôt de publication : [mohcinekh1.github.io](https://github.com/mohcinekh1/mohcinekh1.github.io). Adresse publique : [https://mohcinekh1.github.io/](https://mohcinekh1.github.io/).
 
-Le workflow `.github/workflows/deploy-pages.yml` installe les dépendances, exécute les vérifications, compile le site et publie uniquement `dist/client` sur GitHub Pages à chaque envoi sur `main`. Dans les paramètres Pages du dépôt, la source de publication doit être **GitHub Actions**. Le workflow peut aussi être lancé manuellement depuis l’onglet Actions.
+Le workflow `.github/workflows/deploy-pages.yml` installe les dépendances, compile le site, exécute les vérifications puis publie uniquement `dist/client` sur GitHub Pages à chaque envoi sur `main`. Dans les paramètres Pages du dépôt, la source de publication doit être **GitHub Actions**. Le workflow peut aussi être lancé manuellement depuis l’onglet Actions.
 
 ## Modifier les contenus
 
